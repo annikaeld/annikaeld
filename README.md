@@ -25,3 +25,4 @@ I care about accessibility, thoughtful design, and clean, maintainable code. I e
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/annika-eld%C3%B8y-6ba352198/)
+[Portfolio](https://kodel.no/)
